@@ -104,10 +104,7 @@ This project is open-source and available under the MIT License.
 
 👨‍💻 Author
 
-Pranav G
-📧 [YourEmail@example.com]
-💼 [LinkedIn Profile or GitHub Profile Link]
+Dheeraj sai Baddila
+📧 Dheerajsai833@gmail.com
+💼 https://github.com/dheerajsai833-web
 
-⸻
-
-Would you like me to make this README auto-generate a preview image (screenshot) using a Markdown badge (so it looks professional on GitHub)? I can add that next.
